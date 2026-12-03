@@ -113,3 +113,11 @@ footer a{color:var(--muted)}
 .hubbar{background:#0B1E4F;text-align:center;padding:8px 12px;font-size:14px}
 .hubbar a{color:#fff;font-weight:600;text-decoration:none}
 .hubbar a:hover{text-decoration:underline}
+
+/* help page */
+.help .shot{margin:18px 0 28px}
+.help .shot img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -28px rgba(14,21,48,.45)}
+.help .shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.help .toc{line-height:2}
+.help table.icons td{padding:8px 14px 8px 0;vertical-align:middle}
+.help h3{margin-top:22px}
