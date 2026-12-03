@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ListHop: copy eBay listings to Facebook Marketplace and Vinted</title>
+<meta name="description" content="ListHop is a Chrome extension that fills Facebook Marketplace and Vinted from your eBay listings. First 10 cross-listings free, then £2.99 a month.">
+<meta name="theme-color" content="#2563EB">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://fliptoolbox.com/listhop/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ListHop">
+<meta property="og:url" content="https://fliptoolbox.com/listhop/">
+<meta property="og:title" content="ListHop: list it on eBay once, hop to Facebook and Vinted">
+<meta property="og:description" content="Stop retyping your listings. First 10 cross-listings free.">
+<meta property="og:image" content="https://fliptoolbox.com/listhop/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ListHop logo with the tagline List it once. Hop it everywhere.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ListHop", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome, Edge, Brave", "description": "Chrome extension that fills Facebook Marketplace and Vinted listing forms from your eBay listings.", "url": "https://fliptoolbox.com/listhop/", "image": "https://fliptoolbox.com/listhop/og.png", "offers": {"@type": "Offer", "price": "2.99", "priceCurrency": "GBP", "description": "First 10 cross-listings free, then £2.99 per month"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this allowed?", "acceptedAnswer": {"@type": "Answer", "text": "ListHop works in your own logged-in browser and never publishes for you. Each website has its own terms about automation, so please check them and use ListHop responsibly."}}, {"@type": "Question", "name": "Which sites does it work with?", "acceptedAnswer": {"@type": "Answer", "text": "eBay (UK, US, Australia, Canada, Germany, France, Italy, Spain, Ireland and Netherlands), Facebook Marketplace and the main Vinted country sites."}}, {"@type": "Question", "name": "Does it work on my phone?", "acceptedAnswer": {"@type": "Answer", "text": "No. It's a desktop extension for Chrome, Edge and Brave."}}, {"@type": "Question", "name": "What if a field isn't filled in?", "acceptedAnswer": {"@type": "Answer", "text": "You'll see which ones in the ListHop panel, each with a Copy button. Category, brand and size on Vinted are usually picked by you."}}, {"@type": "Question", "name": "What about videos?", "acceptedAnswer": {"@type": "Answer", "text": "If your eBay listing's video is available as a normal file, ListHop copies it too. Some eBay videos are streamed in pieces and can't be copied, and the panel tells you when that happens."}}, {"@type": "Question", "name": "What counts as a cross-listing?", "acceptedAnswer": {"@type": "Answer", "text": "One click of Auto-fill for one saved listing on one site. Trying the same listing again on the same site doesn't count twice."}}, {"@type": "Question", "name": "Can you see my listings?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your listings and settings are stored in your browser. See the privacy policy."}}, {"@type": "Question", "name": "How do I cancel?", "acceptedAnswer": {"@type": "Answer", "text": "Click the ListHop icon in your browser toolbar and choose Manage or cancel subscription. You can also email us and we'll help."}}]}]</script>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logo.svg" alt="ListHop logo" width="32" height="32">ListHop</a>
+    <ul>
+      <li><a href="index.html#how">How it works</a></li>
+      <li><a href="index.html#features">Features</a></li>
+      <li><a href="index.html#status">Status icons</a></li>
+      <li><a href="index.html#pricing">Pricing</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn-primary" href="mailto:support@fliptoolbox.com?subject=Tell%20me%20when%20ListHop%20is%20live" style="padding:10px 18px;font-size:15px">Add to Chrome</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">🧩 Chrome extension · eBay → Facebook Marketplace &amp; Vinted</span>
+      <h1>List it once.<br><em>Hop</em> it everywhere.<span class="kw">Copy your eBay listings to Facebook Marketplace and Vinted</span></h1>
+      <p class="lead">ListHop fills the Facebook Marketplace and Vinted forms from your eBay listings: photos, title, price and description. No more retyping, and you press Publish yourself.</p>
+      <div class="cta" id="get">
+        <a class="btn btn-primary" href="mailto:support@fliptoolbox.com?subject=Tell%20me%20when%20ListHop%20is%20live">Add to Chrome, it’s free to try</a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+      <p class="note">10 free cross-listings, then £2.99 a month · Chrome, Edge and Brave</p>
+      <div class="flow"><span>eBay</span><i>→</i><span>Facebook Marketplace</span><span>Vinted</span></div>
+    </div>
+
+    <div class="stage" aria-hidden="true">
+      <div class="win">
+        <div class="bar"><b></b><b></b><b></b><span class="url">ebay.co.uk/itm/…</span></div>
+        <div class="listing">
+          <div class="photo"></div>
+          <div>
+            <h4>Vintage film camera with leather case, tested and working</h4>
+            <div class="meta">Used · Buy It Now</div>
+            <div class="price">£45.00</div>
+            <span class="savebtn">Save to ListHop ✓</span>
+          </div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="t">ListHop <span class="dots"><span class="dot g">FB</span><span class="dot a">V</span></span></div>
+        <div class="go">Auto-fill this form</div>
+        <div class="ok">✓ Photos: 6 attached</div>
+        <div class="ok">✓ Title</div>
+        <div class="ok">✓ Price</div>
+        <div class="ok">✓ Description</div>
+        <div class="bad">✗ Category: pick it yourself</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="how" style="padding-top:56px">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Three clicks. Two more places to sell.</h2>
+      <p>Your eBay listing is the master copy. ListHop does the copying.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Save</h3><p>Open one of your eBay listings and click “Save to ListHop”. You can also save straight from your Manage active listings page.</p></div>
+      <div class="step"><h3>Fill</h3><p>Open Facebook Marketplace or Vinted’s new-item page and click “Auto-fill”. Photos, title, price, condition and description appear.</p></div>
+      <div class="step"><h3>Publish</h3><p>Check it over, pick anything it couldn’t fill, and press Publish yourself. ListHop never posts for you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Made by a seller, for sellers.</h2>
+      <p>Everything you need to get one listing onto three sites without the typing.</p>
+    </div>
+    <div class="features">
+      <div class="feature"><div class="ico">📸</div><h3>Photos and video</h3><p>Photos are copied across, and so is your eBay video when eBay provides it as a normal file.</p></div>
+      <div class="feature"><div class="ico">🏷️</div><h3>Title, price and condition</h3><p>Condition is matched to each site’s own options, with an optional price reduction, for example 10% under eBay.</p></div>
+      <div class="feature"><div class="ico">🗂️</div><h3>Facebook category matching</h3><p>Your eBay category is matched to the closest Marketplace category.</p></div>
+      <div class="feature"><div class="ico">🧹</div><h3>eBay clutter removed</h3><p>Divider lines, “thanks for looking” and any words you choose are stripped out of your description.</p></div>
+      <div class="feature"><div class="ico">✍️</div><h3>Your own extra text</h3><p>Add your collection details or sign-off to the end of every Facebook or Vinted description, automatically.</p></div>
+      <div class="feature"><div class="ico">📚</div><h3>Book listings sorted</h3><p>Real ISBNs are used as they are, and you can have Vinted’s ISBN and language boxes filled when a listing has none.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="status">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>See what’s been posted at a glance.</h2>
+      <p>Two small icons on every eBay item show whether you’ve cross-listed it: FB for Facebook Marketplace, V for Vinted.</p>
+    </div>
+    <div class="status-row">
+      <div class="stat"><span class="dot r">FB</span><h3>Red: not posted</h3><p>Nothing has been filled in for this site yet.</p></div>
+      <div class="stat"><span class="dot a">V</span><h3>Amber: filled, not published</h3><p>You’ve run Auto-fill but haven’t published the listing yet.</p></div>
+      <div class="stat"><span class="dot g">FB</span><h3>Green: published</h3><p>The listing went live. Click any icon to change its colour by hand.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center"><h2>Simple pricing</h2><p>Try it on your own listings before you pay anything.</p></div>
+    <div class="price-card">
+      <div class="big">£2.99<small> / month</small></div>
+      <ul><li>First 10 cross-listings free</li><li>Saving from eBay is always free</li><li>Cancel any time</li></ul>
+      <a class="btn btn-primary" href="mailto:support@fliptoolbox.com?subject=Tell%20me%20when%20ListHop%20is%20live">Try it free</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>Handy for…</h2></div>
+    <div class="who">
+      <div><span>🛍️</span>Part-time resellers</div>
+      <div><span>🧺</span>Decluttering weekends</div>
+      <div><span>📖</span>Book and media sellers</div>
+      <div><span>⏱️</span>Anyone short of time</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div class="sec-head"><h2>Questions</h2></div>
+    <details><summary>Is this allowed?</summary><p>ListHop works in your own logged-in browser and never publishes for you. Each website has its own terms about automation, so please check them and use ListHop responsibly.</p></details>
+    <details><summary>Which sites does it work with?</summary><p>eBay (UK, US, Australia, Canada, Germany, France, Italy, Spain, Ireland and Netherlands), Facebook Marketplace and the main Vinted country sites.</p></details>
+    <details><summary>Does it work on my phone?</summary><p>No. It's a desktop extension for Chrome, Edge and Brave.</p></details>
+    <details><summary>What if a field isn't filled in?</summary><p>You'll see which ones in the ListHop panel, each with a Copy button. Category, brand and size on Vinted are usually picked by you.</p></details>
+    <details><summary>What about videos?</summary><p>If your eBay listing's video is available as a normal file, ListHop copies it too. Some eBay videos are streamed in pieces and can't be copied, and the panel tells you when that happens.</p></details>
+    <details><summary>What counts as a cross-listing?</summary><p>One click of Auto-fill for one saved listing on one site. Trying the same listing again on the same site doesn't count twice.</p></details>
+    <details><summary>Can you see my listings?</summary><p>No. Your listings and settings are stored in your browser. See the <a href="privacy-policy.html">privacy policy</a>.</p></details>
+    <details><summary>How do I cancel?</summary><p>Click the ListHop icon in your browser toolbar and choose Manage or cancel subscription. You can also email us and we'll help.</p></details>
+    <p class="note">Early release: Facebook and Vinted change their pages, so now and then a field needs filling by hand.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="final">
+      <h2>Stop retyping your listings.</h2>
+      <p>List it on eBay once, then hop to Facebook and Vinted in a click. Your first 10 are free.</p>
+      <a class="btn btn-primary" href="mailto:support@fliptoolbox.com?subject=Tell%20me%20when%20ListHop%20is%20live">Add to Chrome</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> ListHop</span>
+    <span><a href="privacy-policy.html">Privacy policy</a> &nbsp;·&nbsp; <a href="mailto:support@fliptoolbox.com">Contact</a></span>
+    <span>ListHop is not affiliated with eBay, Meta/Facebook or Vinted. All trademarks belong to their owners.</span>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
