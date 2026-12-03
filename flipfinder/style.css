@@ -100,3 +100,8 @@ footer a{color:var(--muted)}
 }
 
 .hero h1 .kw{display:block;font-family:"Inter",system-ui,sans-serif;font-weight:600;font-size:clamp(15px,1.7vw,19px);letter-spacing:0;line-height:1.4;color:var(--muted);margin-top:18px}
+
+/* link back to the FlipToolbox home page */
+.hubbar{background:#0B1E4F;text-align:center;padding:8px 12px;font-size:14px}
+.hubbar a{color:#fff;font-weight:600;text-decoration:none}
+.hubbar a:hover{text-decoration:underline}

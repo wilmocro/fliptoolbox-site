@@ -108,3 +108,8 @@ footer a{color:var(--muted)}
  section{padding:68px 0}
 }
 @media (prefers-reduced-motion:no-preference){.btn{transition:filter .15s,transform .15s}.btn:hover{transform:translateY(-1px)}}
+
+/* link back to the FlipToolbox home page */
+.hubbar{background:#0B1E4F;text-align:center;padding:8px 12px;font-size:14px}
+.hubbar a{color:#fff;font-weight:600;text-decoration:none}
+.hubbar a:hover{text-decoration:underline}
