@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FlipFinder", "applicationCategory": "BusinessApplication", "operatingSystem": "Android", "description": "Android app that scans books, DVDs and video games and checks live eBay listings to estimate resale profit.", "url": "https://fliptoolbox.com/flipfinder/", "image": "https://fliptoolbox.com/flipfinder/og.png"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What can FlipFinder scan?", "acceptedAnswer": {"@type": "Answer", "text": "Books, DVDs and video games. Barcodes (ISBN, EAN and UPC) give the most accurate results, and titles on covers and spines are read too, for items with no barcode or barcodes facing away."}}, {"@type": "Question", "name": "Does it work on iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. FlipFinder is an Android app."}}, {"@type": "Question", "name": "Which eBay sites does it use?", "acceptedAnswer": {"@type": "Answer", "text": "eBay UK (ebay.co.uk, £) or eBay USA (ebay.com, $). You choose in Settings."}}, {"@type": "Question", "name": "What personal information does FlipFinder collect?", "acceptedAnswer": {"@type": "Answer", "text": "None that identifies you. There's no account, so no password, login, name or email address. FlipFinder doesn't ask for your location or contacts, and it has no advertising or analytics trackers. Your photos are read on your phone and never uploaded. Only barcode numbers or title text are sent to look up prices, and your settings stay on your phone. As with any internet service, the lookup server (hosted by Cloudflare) can see your IP address when your phone connects. Full details are in the privacy policy."}}, {"@type": "Question", "name": "Are my photos uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Barcodes and text are read on your phone. Only the barcode numbers or title text are sent to look up prices. See the privacy policy."}}, {"@type": "Question", "name": "How accurate are the profit figures?", "acceptedAnswer": {"@type": "Answer", "text": "They're estimates. Prices come from live eBay listings, and fees and postage use typical costs. They're designed to help you decide quickly, so always check before buying anything expensive."}}, {"@type": "Question", "name": "Do I need an eBay account?", "acceptedAnswer": {"@type": "Answer", "text": "No. FlipFinder looks up public eBay listings, so you don't need to sign in to check prices."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FlipFinder", "applicationCategory": "BusinessApplication", "operatingSystem": "Android", "description": "Android app that scans books, DVDs and video games and checks live eBay listings to estimate resale profit.", "url": "https://fliptoolbox.com/flipfinder/", "image": "https://fliptoolbox.com/flipfinder/og.png"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What can FlipFinder scan?", "acceptedAnswer": {"@type": "Answer", "text": "Books, DVDs and video games. Barcodes (ISBN, EAN and UPC) give the most accurate results, and titles on covers and spines are read too, for items with no barcode or barcodes facing away."}}, {"@type": "Question", "name": "Does it work on iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. FlipFinder is an Android app."}}, {"@type": "Question", "name": "Which eBay sites does it use?", "acceptedAnswer": {"@type": "Answer", "text": "eBay UK (ebay.co.uk, £) or eBay USA (ebay.com, $). You choose in Settings."}}, {"@type": "Question", "name": "What personal information does FlipFinder collect?", "acceptedAnswer": {"@type": "Answer", "text": "None that identifies you. There's no account, so no password, login, name or email address. FlipFinder doesn't ask for your location or contacts, and it has no advertising or analytics trackers. By default your photos are read on your phone and never uploaded. If you choose the optional AI recognition, the photo is sent securely to an AI service to read it, and we don't keep it. A random code (not linked to your name) is used to count your AI scan credits, and your settings stay on your phone. As with any internet service, the lookup server (hosted by Cloudflare) can see your IP address when your phone connects. Full details are in the privacy policy."}}, {"@type": "Question", "name": "Are my photos uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "Not by default. The standard text recognition reads barcodes and titles on your phone, and the photo never leaves it. If you switch on the optional AI recognition, that photo is shrunk and sent securely to an AI service (currently Anthropic) to identify the items. We don't store it, and the AI service handles it under its own privacy policy. Barcode scanning never uploads an image. See the privacy policy."}}, {"@type": "Question", "name": "How accurate are the profit figures?", "acceptedAnswer": {"@type": "Answer", "text": "They're estimates. Prices come from live eBay listings, and fees and postage use typical costs. They're designed to help you decide quickly, so always check before buying anything expensive."}}, {"@type": "Question", "name": "Do I need an eBay account?", "acceptedAnswer": {"@type": "Answer", "text": "No. FlipFinder looks up public eBay listings, so you don't need to sign in to check prices."}}]}]</script>
 </head>
 <body>
 
@@ -82,6 +82,27 @@
   </div>
 </header>
 
+<section id="demo" class="demo" style="padding:8px 0 56px">
+  <div class="wrap">
+    <div class="demovid">
+      <video controls preload="metadata" playsinline poster="video/barcode-scan-poster.jpg" aria-describedby="demo-desc">
+        <source src="video/barcode-scan.mp4" type="video/mp4">
+        Your browser can't play this video. It shows FlipFinder scanning a book's barcode and returning a BUY verdict with an estimated profit.
+      </video>
+    </div>
+    <div>
+      <span class="eyebrow">See it in action</span>
+      <h2 style="margin:6px 0 14px">One barcode. One clear answer.</h2>
+      <p id="demo-desc" class="lead" style="margin:0 0 18px">Point the camera at a barcode and FlipFinder checks live eBay listings straight away. This 16-second clip shows a book scanned, a BUY verdict, and the estimated profit once fees and postage are taken off.</p>
+      <ul class="tiplist" style="margin:0 0 0 20px">
+        <li>Barcode scans are free and match the exact edition.</li>
+        <li>See the profit, and how many sellers are already listing it.</li>
+        <li>Add keepers to a list and export it as a CSV.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section id="how" style="padding-top:40px">
   <div class="wrap">
     <div class="sec-head">
@@ -110,6 +131,43 @@
       <div class="feature"><div class="ico">🎛️</div><h3>Your rules, per category</h3><p>Set your own buy price, minimum profit and maximum competition separately for books, DVDs and games.</p></div>
       <div class="feature"><div class="ico">🔗</div><h3>Check elsewhere in one tap</h3><p>Jump straight to eBay sold listings, Vinted or a trade-in site for any item to double-check before you buy.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="tips" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Get the best results.</h2>
+      <p>A little care with the photo makes a big difference to what FlipFinder can read.</p>
+    </div>
+    <div class="tipgrid">
+      <figure class="tipfig good">
+        <img src="tip_good.jpg" alt="Close-up photo of DVD shelves with readable spines" loading="lazy" width="675" height="900">
+        <figcaption><b>Do this.</b> Get close, one or two shelves at a time, about 15&ndash;30 items, so every spine is easy to read.</figcaption>
+      </figure>
+      <figure class="tipfig bad">
+        <img src="tip_bad.jpg" alt="Wide photo of many shelves from far away" loading="lazy" width="675" height="900">
+        <figcaption><b>Not this.</b> Too far away and too many shelves in one photo. Small spines get missed.</figcaption>
+      </figure>
+    </div>
+    <div class="tipgrid">
+      <figure class="tipfig good">
+        <img src="tip2_good.jpg" alt="Books standing upright and straight with spines facing the camera" loading="lazy" width="675" height="900">
+        <figcaption><b>Do this.</b> Stand items upright and straight, spines facing you, so titles are easy to read.</figcaption>
+      </figure>
+      <figure class="tipfig bad">
+        <img src="tip2_bad.jpg" alt="Books slanted, piled up and sideways" loading="lazy" width="675" height="900">
+        <figcaption><b>Not this.</b> Slanted, piled up or sideways items are hard to read. Straighten them first.</figcaption>
+      </figure>
+    </div>
+    <ul class="tiplist">
+      <li>Choose the category first (Books, DVDs, Games or VHS).</li>
+      <li>Stand leaning items up straight, with the spines facing you.</li>
+      <li>Use good, even light and avoid glare on shiny cases.</li>
+      <li>Hold the phone level and steady. Work along the shelf, photo by photo.</li>
+      <li>Barcodes are the most accurate &ndash; the barcode scans are free.</li>
+      <li>Poor signal or dim shop? Take the photos now and scan them later from your gallery.</li>
+    </ul>
   </div>
 </section>
 
@@ -149,8 +207,8 @@
     <details><summary>What can FlipFinder scan?</summary><p>Books, DVDs and video games. Barcodes (ISBN, EAN and UPC) give the most accurate results, and titles on covers and spines are read too, for items with no barcode or barcodes facing away.</p></details>
     <details><summary>Does it work on iPhone?</summary><p>Not yet. FlipFinder is an Android app.</p></details>
     <details><summary>Which eBay sites does it use?</summary><p>eBay UK (ebay.co.uk, £) or eBay USA (ebay.com, $). You choose in Settings.</p></details>
-    <details><summary>What personal information does FlipFinder collect?</summary><p>None that identifies you. There's no account, so no password, login, name or email address. FlipFinder doesn't ask for your location or contacts, and it has no advertising or analytics trackers. Your photos are read on your phone and never uploaded. Only barcode numbers or title text are sent to look up prices, and your settings stay on your phone. As with any internet service, the lookup server (hosted by Cloudflare) can see your IP address when your phone connects. Full details are in the <a href="privacy.html">privacy policy</a>.</p></details>
-    <details><summary>Are my photos uploaded anywhere?</summary><p>No. Barcodes and text are read on your phone. Only the barcode numbers or title text are sent to look up prices. See the <a href="privacy.html">privacy policy</a>.</p></details>
+    <details><summary>What personal information does FlipFinder collect?</summary><p>None that identifies you. There's no account, so no password, login, name or email address. FlipFinder doesn't ask for your location or contacts, and it has no advertising or analytics trackers. By default your photos are read on your phone and never uploaded. If you choose the optional AI recognition, the photo is sent securely to an AI service to read it, and we don't keep it. A random code (not linked to your name) is used to count your AI scan credits, and your settings stay on your phone. As with any internet service, the lookup server (hosted by Cloudflare) can see your IP address when your phone connects. Full details are in the <a href="privacy.html">privacy policy</a>.</p></details>
+    <details><summary>Are my photos uploaded anywhere?</summary><p>Not by default. The standard text recognition reads barcodes and titles on your phone, and the photo never leaves it. If you switch on the optional AI recognition, that photo is shrunk and sent securely to an AI service (currently Anthropic) to identify the items. We don't store it, and the AI service handles it under its own privacy policy. Barcode scanning never uploads an image. See the <a href="privacy.html">privacy policy</a>.</p></details>
     <details><summary>How accurate are the profit figures?</summary><p>They're estimates. Prices come from live eBay listings, and fees and postage use typical costs. They're designed to help you decide quickly, so always check before buying anything expensive.</p></details>
     <details><summary>Do I need an eBay account?</summary><p>No. FlipFinder looks up public eBay listings, so you don't need to sign in to check prices.</p></details>
   </div>
